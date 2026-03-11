@@ -1,251 +1,318 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CV Fida Nujjiya - Informatics & Data Analyst</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <style>
-        :root {
-            --dark-green: #064e3b;  /* Hijau Botol Profesional */
-            --emerald: #10b981;     /* Hijau Terang Aksent */
-            --bg-light: #f0fdf4;    /* Background Hijau Sangat Muda */
-            --text-dark: #111827;
-            --text-muted: #4b5563;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        body {
-            font-family: 'Inter', -apple-system, sans-serif;
-            background-color: #f3f4f6;
-            margin: 0;
-            padding: 40px 15px;
-            color: var(--text-dark);
-        }
+<title>CV Fida Nujjiya</title>
 
-        .cv-container {
-            max-width: 850px;
-            margin: 0 auto;
-            background: white;
-            border-radius: 16px;
-            overflow: hidden;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
-            display: flex;
-            min-height: 1000px;
-        }
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 
-        /* Sidebar Kiri */
-        .sidebar {
-            width: 280px;
-            background-color: var(--dark-green);
-            color: white;
-            padding: 40px 30px;
-        }
+<style>
 
-        .profile-box {
-            background: var(--emerald);
-            width: 70px;
-            height: 70px;
-            border-radius: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 2rem;
-            font-weight: 800;
-            margin-bottom: 20px;
-        }
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
 
-        .sidebar h2 {
-            font-size: 0.9rem;
-            text-transform: uppercase;
-            letter-spacing: 1.5px;
-            color: var(--emerald);
-            border-bottom: 1px solid rgba(255,255,255,0.1);
-            padding-bottom: 5px;
-            margin-top: 35px;
-        }
+body{
+background: linear-gradient(135deg,#064e3b,#10b981);
+padding:40px;
+}
 
-        .contact-info {
-            font-size: 0.85rem;
-            margin-bottom: 15px;
-            word-break: break-all;
-        }
+/* Container */
 
-        .contact-info a { color: white; text-decoration: none; }
-        .contact-info i { width: 20px; color: var(--emerald); }
+.cv-container{
+max-width:1000px;
+margin:auto;
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 15px 40px rgba(0,0,0,0.2);
+display:flex;
+}
 
-        .skill-list {
-            list-style: none;
-            padding: 0;
-            font-size: 0.85rem;
-        }
+/* Sidebar */
 
-        .skill-list li { margin-bottom: 8px; display: flex; align-items: center; gap: 8px; }
-        .skill-list li::before { content: "▹"; color: var(--emerald); }
+.sidebar{
+width:300px;
+background:#064e3b;
+color:white;
+padding:40px 30px;
+text-align:center;
+}
 
-        /* Konten Utama */
-        .main-content {
-            flex: 1;
-            padding: 50px;
-        }
+.profile-img{
+width:120px;
+height:120px;
+border-radius:50%;
+margin:auto;
+background:#10b981;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:40px;
+font-weight:bold;
+margin-bottom:20px;
+}
 
-        header h1 {
-            margin: 0;
-            font-size: 2.5rem;
-            color: var(--dark-green);
-            letter-spacing: -1px;
-        }
+.sidebar h2{
+margin-top:30px;
+font-size:16px;
+color:#10b981;
+border-bottom:1px solid rgba(255,255,255,0.2);
+padding-bottom:5px;
+}
 
-        .tagline {
-            font-size: 1.1rem;
-            color: var(--emerald);
-            font-weight: 600;
-            margin-bottom: 25px;
-        }
+.contact{
+margin-top:15px;
+font-size:14px;
+text-align:left;
+}
 
-        section { margin-bottom: 35px; }
+.contact i{
+width:20px;
+color:#10b981;
+}
 
-        h3 {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            color: var(--dark-green);
-            font-size: 1.25rem;
-            border-left: 4px solid var(--emerald);
-            padding-left: 12px;
-            margin-bottom: 20px;
-        }
+.contact a{
+color:white;
+text-decoration:none;
+}
 
-        .edu-card {
-            background: var(--bg-light);
-            padding: 20px;
-            border-radius: 10px;
-            position: relative;
-        }
+/* Skill bar */
 
-        .gpa-tag {
-            position: absolute;
-            top: 20px;
-            right: 20px;
-            background: var(--dark-green);
-            color: white;
-            padding: 4px 12px;
-            border-radius: 6px;
-            font-weight: bold;
-            font-size: 0.9rem;
-        }
+.skill{
+margin-top:15px;
+text-align:left;
+}
 
-        .project-item {
-            margin-bottom: 20px;
-        }
+.skill-name{
+font-size:13px;
+margin-bottom:5px;
+}
 
-        .project-item strong { color: var(--dark-green); font-size: 1.1rem; }
-        .project-item p { color: var(--text-muted); font-size: 0.95rem; margin: 5px 0; }
+.skill-bar{
+background:#1f2937;
+height:6px;
+border-radius:10px;
+}
 
-        .btn-action {
-            display: block;
-            width: fit-content;
-            margin: 0 auto 20px;
-            background: var(--dark-green);
-            color: white;
-            padding: 12px 24px;
-            border-radius: 8px;
-            border: none;
-            font-weight: bold;
-            cursor: pointer;
-            transition: 0.3s;
-        }
+.skill-fill{
+height:6px;
+background:#10b981;
+border-radius:10px;
+}
 
-        .btn-action:hover { background: var(--emerald); }
+/* Main content */
 
-        @media print {
-            .btn-action { display: none; }
-            body { padding: 0; background: white; }
-            .cv-container { box-shadow: none; border: 1px solid #eee; }
-        }
+.main{
+flex:1;
+padding:50px;
+}
 
-        @media (max-width: 650px) {
-            .cv-container { flex-direction: column; }
-            .sidebar { width: auto; }
-        }
-    </style>
+header h1{
+font-size:34px;
+color:#064e3b;
+}
+
+.tagline{
+color:#10b981;
+font-weight:600;
+margin-bottom:15px;
+}
+
+section{
+margin-top:35px;
+}
+
+section h3{
+color:#064e3b;
+margin-bottom:15px;
+border-left:4px solid #10b981;
+padding-left:10px;
+}
+
+/* Card */
+
+.card{
+background:#f0fdf4;
+padding:20px;
+border-radius:10px;
+position:relative;
+}
+
+.gpa{
+position:absolute;
+top:15px;
+right:15px;
+background:#064e3b;
+color:white;
+padding:4px 10px;
+border-radius:5px;
+font-size:13px;
+}
+
+/* Project */
+
+.project{
+padding:15px;
+border-radius:10px;
+margin-bottom:15px;
+transition:0.3s;
+border:1px solid #eee;
+}
+
+.project:hover{
+transform:translateY(-5px);
+box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+.project strong{
+color:#064e3b;
+}
+
+.print-btn{
+margin-bottom:20px;
+padding:12px 25px;
+border:none;
+background:#064e3b;
+color:white;
+border-radius:8px;
+cursor:pointer;
+font-weight:600;
+}
+
+.print-btn:hover{
+background:#10b981;
+}
+
+@media(max-width:768px){
+.cv-container{
+flex-direction:column;
+}
+.sidebar{
+width:100%;
+}
+}
+
+</style>
 </head>
+
 <body>
 
-    <button class="btn-action" onclick="window.print()">
-        <i class="fas fa-download"></i> Cetak / Simpan PDF
-    </button>
+<button class="print-btn" onclick="window.print()">
+<i class="fa fa-download"></i> Cetak / PDF
+</button>
 
-    <div class="cv-container">
-        <aside class="sidebar">
-            <div class="profile-box">FN</div>
-            
-            <h2>Kontak</h2>
-            <div class="contact-info">
-                <i class="fas fa-envelope"></i> fida.nujjiya@email.com
-            </div>
-            <div class="contact-info">
-                <i class="fab fa-github"></i> 
-                <a href="https://github.com/JiyaNujjiya" target="_blank">github.com/JiyaNujjiya</a>
-            </div>
-            <div class="contact-info">
-                <i class="fas fa-location-dot"></i> Indonesia
-            </div>
+<div class="cv-container">
 
-            <h2>Teknis</h2>
-            <ul class="skill-list">
-                <li>Python (Data Science)</li>
-                <li>Java (Core/OOP)</li>
-                <li>SQL (Basics)</li>
-                <li>Data Visualization</li>
-                <li>Jupyter Notebook</li>
-            </ul>
+<div class="sidebar">
 
-            <h2>Bahasa</h2>
-            <p style="font-size: 0.85rem; line-height: 1.6;">
-                <b>Indonesia</b> - Native<br>
-                <b>English</b> - Intermediate
-            </p>
-        </aside>
+<div class="profile-img">FN</div>
 
-        <main class="main-content">
-            <header>
-                <h1>Fida Nujjiya</h1>
-                <div class="tagline">Informatics Student & Data Enthusiast</div>
-                <p style="color: var(--text-muted); font-size: 0.95rem;">
-                    Mahasiswa Informatika semester 6 yang berfokus pada analisis data. Memiliki kemampuan logika pemrograman yang kuat di <b>Python</b> dan <b>Java</b>, serta antusias dalam memecahkan masalah melalui pendekatan berbasis data.
-                </p>
-            </header>
+<h2>Kontak</h2>
 
-            <section>
-                <h3>Pendidikan</h3>
-                <div class="edu-card">
-                    <div class="gpa-tag">IPK 3.63</div>
-                    <div style="font-weight: 800; font-size: 1.1rem;">S1 Teknik Informatika</div>
-                    <div style="color: var(--text-muted);">[Nama Universitas Kamu]</div>
-                    <div style="font-size: 0.85rem; margin-top: 5px;">2021 — Sekarang</div>
-                </div>
-            </section>
+<div class="contact">
+<p><i class="fa fa-envelope"></i> fida.nujjiya@email.com</p>
+<p><i class="fab fa-github"></i>
+<a href="https://github.com/JiyaNujjiya">github.com/JiyaNujjiya</a></p>
+<p><i class="fa fa-location-dot"></i> Indonesia</p>
+</div>
 
-            <section>
-                <h3>Proyek Coding & Data</h3>
-                <div class="project-item">
-                    <strong>Exploratory Data Analysis (Python)</strong>
-                    <p>Menganalisis dataset mentah menggunakan library <i>Pandas</i> dan <i>Numpy</i> untuk menemukan pola unik dan memvisualisasikannya secara informatif.</p>
-                </div>
-                <div class="project-item">
-                    <strong>Sistem Manajemen Data (Java)</strong>
-                    <p>Membangun aplikasi berbasis teks menggunakan konsep OOP untuk mengelola entri data secara sistematis dan efisien.</p>
-                </div>
-            </section>
+<h2>Skills</h2>
 
-            <section>
-                <h3>Personal Strength</h3>
-                <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.8;">
-                    Mampu bekerja dalam tim, memiliki ketelitian tinggi dalam pengolahan angka, dan selalu haus akan teknologi baru di bidang <i>Data Science</i> dan <i>Software Engineering</i>.
-                </p>
-            </section>
-        </main>
-    </div>
+<div class="skill">
+<div class="skill-name">Python</div>
+<div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
+</div>
+
+<div class="skill">
+<div class="skill-name">Java</div>
+<div class="skill-bar"><div class="skill-fill" style="width:75%"></div></div>
+</div>
+
+<div class="skill">
+<div class="skill-name">SQL</div>
+<div class="skill-bar"><div class="skill-fill" style="width:65%"></div></div>
+</div>
+
+<div class="skill">
+<div class="skill-name">Data Visualization</div>
+<div class="skill-bar"><div class="skill-fill" style="width:70%"></div></div>
+</div>
+
+<h2>Bahasa</h2>
+
+<p style="font-size:14px;margin-top:10px">
+Indonesia - Native<br>
+English - Intermediate
+</p>
+
+</div>
+
+<div class="main">
+
+<header>
+<h1>Fida Nujjiya</h1>
+<div class="tagline">Informatics Student & Data Enthusiast</div>
+
+<p style="color:#555">
+Mahasiswa Informatika semester 6 yang berfokus pada analisis data.
+Memiliki kemampuan pemrograman di Python dan Java serta tertarik pada
+Data Science dan Software Engineering.
+</p>
+
+</header>
+
+<section>
+
+<h3>Pendidikan</h3>
+
+<div class="card">
+<div class="gpa">IPK 3.63</div>
+
+<b>S1 Teknik Informatika</b><br>
+[Nama Universitas Kamu]<br>
+<span style="font-size:13px">2021 — Sekarang</span>
+
+</div>
+
+</section>
+
+<section>
+
+<h3>Proyek Coding</h3>
+
+<div class="project">
+<strong>Exploratory Data Analysis (Python)</strong>
+<p>Menganalisis dataset menggunakan Pandas dan Numpy serta membuat visualisasi data.</p>
+</div>
+
+<div class="project">
+<strong>Sistem Manajemen Data (Java)</strong>
+<p>Membangun aplikasi berbasis OOP untuk pengelolaan data secara sistematis.</p>
+</div>
+
+</section>
+
+<section>
+
+<h3>Personal Strength</h3>
+
+<p style="color:#555">
+Teliti dalam analisis data, mampu bekerja dalam tim, serta memiliki
+ketertarikan tinggi pada pengembangan teknologi dan data science.
+</p>
+
+</section>
+
+</div>
+
+</div>
 
 </body>
 </html>

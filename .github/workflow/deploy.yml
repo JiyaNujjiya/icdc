@@ -21,7 +21,7 @@ jobs:
       - name: Deploy to ECS
         run: |
           ssh -o StrictHostKeyChecking=no ubuntu@172-31-6-253 << 'EOF'
-          cd /var/www/html/icdc
+          cd /var/www/icdc
           sudo git pull origin main
           # Restart Nginx or any other service if needed
           sudo systemctl restart nginx
